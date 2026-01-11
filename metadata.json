@@ -1,0 +1,8 @@
+{
+  "name": "ALBAWASEL - Fashion AI Hub",
+  "description": "منصة أزياء راقية تتميز بمصمم ذكي ومرشد صوتي تفاعلي مدعوم بتقنيات Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
